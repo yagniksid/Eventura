@@ -1,0 +1,12 @@
+{
+  "name": "eventyura",
+  "private": true,
+  "scripts": {
+    "dev:client": "npm run dev --prefix Client",
+    "dev:server": "npm start --prefix Server",
+    "start:server": "npm start --prefix Server",
+    "install:all": "npm install --prefix Client && npm install --prefix Server",
+    "build:client": "npm run build --prefix Client",
+    "build:server": "npm run build --prefix Server"
+  }
+}
